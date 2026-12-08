@@ -1,34 +1,4 @@
 {
   "@context": "../schema/context.jsonld",
-  "entries": [
-    {
-      "@id": "expressions:1",
-      "@type": "Expression",
-      "label": "Test",
-      "languages": [
-        "terms:German"
-      ]
-    },
-    {
-      "@id": "expressions:1-2-2",
-      "@type": "Expression",
-      "label": "seconda pars",
-      "notes": [
-        {
-          "label": "wie geil isses?",
-          "html": "voll geil"
-        }
-      ],
-      "languages": [
-        "terms:Latin"
-      ],
-      "partOfExpression": "expressions:1"
-    },
-    {
-      "@id": "expressions:3",
-      "@type": "Expression",
-      "label": "quatsch mit soß",
-      "partOfExpression": "expressions:3"
-    }
-  ]
+  "entries": []
 }
