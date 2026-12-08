@@ -2,7 +2,8 @@
   "catalogue": {
     "label": "Werkverzeichnis Orlando hol dein Lasso raus",
     "abbreviation": "LaV",
-    "composer": "Lasso, Orlando du"
+    "composer": "Lasso, Orlando du",
+    "description": "Das ist der Test für den Info Text."
   },
   "entities": {
     "works": true,
@@ -60,7 +61,12 @@
     "bibliography.editors": true,
     "bibliography.publication": true,
     "bibliography.series": true,
-    "bibliography.volumeNumber": true
+    "bibliography.volumeNumber": true,
+    "manifestations.titles": true,
+    "items.label": true,
+    "items.exemplifies": true,
+    "persons.familyName": true,
+    "institutions.name": true
   },
   "presetId": "lasso"
 }

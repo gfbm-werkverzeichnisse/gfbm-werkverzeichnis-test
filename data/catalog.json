@@ -4,5 +4,6 @@
   "@type": "Catalogue",
   "label": "Werkverzeichnis Orlando hol dein Lasso raus",
   "catalogueAbbreviation": "LaV",
-  "composer": "persons:lasso"
+  "composer": "persons:lasso",
+  "description": "Das ist der Test für den Info Text."
 }
