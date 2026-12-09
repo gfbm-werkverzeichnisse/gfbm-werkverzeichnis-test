@@ -1,19 +1,4 @@
 {
   "@context": "../schema/context.jsonld",
-  "entries": [
-    {
-      "@id": "manifestations:krasse-handschrift-jo",
-      "@type": "Manifestation",
-      "titles": [
-        {
-          "text": {
-            "@none": "krasse handschrift jo"
-          }
-        }
-      ],
-      "classifications": [
-        "terms:Manuscript"
-      ]
-    }
-  ]
+  "entries": []
 }

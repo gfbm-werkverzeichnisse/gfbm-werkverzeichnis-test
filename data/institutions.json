@@ -1,10 +1,4 @@
 {
   "@context": "../schema/context.jsonld",
-  "entries": [
-    {
-      "@id": "institutions:Muenchen",
-      "@type": "Institution",
-      "name": "München"
-    }
-  ]
+  "entries": []
 }
