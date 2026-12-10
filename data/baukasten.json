@@ -16,7 +16,7 @@
     "instrumentations": true,
     "bibliography": true
   },
-  "expressionMode": "auto",
+  "expressionMode": "manual",
   "fields": {
     "works.identifiers": true,
     "works.contributors": true,
@@ -67,7 +67,10 @@
     "bibliography.authors": true,
     "bibliography.editors": true,
     "bibliography.publication": true,
-    "persons.familyName": true
+    "persons.familyName": true,
+    "works.titles": true,
+    "works.realisedIn": true,
+    "instrumentations.label": true
   },
   "presetId": "lebeau"
 }
