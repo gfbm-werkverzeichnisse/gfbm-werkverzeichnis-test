@@ -1,9 +1,9 @@
 {
   "catalogue": {
-    "label": "Werkverzeichnis Luise Adolpha Le Beau",
+    "label": "Werkverzeichnis Testperson",
     "abbreviation": "LBWV",
     "composer": "Le Beau, Luise Adolpha",
-    "description": "Test Info Text"
+    "description": "Test Info Text Test"
   },
   "entities": {
     "works": true,
@@ -66,7 +66,8 @@
     "bibliography.titles": true,
     "bibliography.authors": true,
     "bibliography.editors": true,
-    "bibliography.publication": true
+    "bibliography.publication": true,
+    "persons.familyName": true
   },
   "presetId": "lebeau"
 }

@@ -2,8 +2,8 @@
   "@context": "../schema/context.jsonld",
   "@id": "urn:uuid:dataCatalogs/catalog",
   "@type": "Catalogue",
-  "label": "Werkverzeichnis Luise Adolpha Le Beau",
+  "label": "Werkverzeichnis Testperson",
   "catalogueAbbreviation": "LBWV",
   "composer": "persons:le-beau",
-  "description": "Test Info Text"
+  "description": "Test Info Text Test"
 }

@@ -1,4 +1,41 @@
 {
   "@context": "../schema/context.jsonld",
-  "entries": []
+  "entries": [
+    {
+      "@id": "works:1",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "de": "Das traurige Lied"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "LBWV",
+          "value": "1"
+        },
+        {
+          "list": "op.",
+          "value": "4"
+        }
+      ],
+      "status": "kein plan",
+      "genres": [
+        "Sonate"
+      ],
+      "contributors": [
+        {
+          "agent": "persons:le-beau",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:1",
+        "expressions:1-2"
+      ]
+    }
+  ]
 }

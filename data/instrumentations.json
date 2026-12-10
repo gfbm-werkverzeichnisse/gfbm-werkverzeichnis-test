@@ -1,4 +1,15 @@
 {
   "@context": "../schema/context.jsonld",
-  "entries": []
+  "entries": [
+    {
+      "@id": "instrumentations:Deutsch",
+      "@type": "Instrumentation",
+      "label": "Deutsch"
+    },
+    {
+      "@id": "instrumentations:Orchester",
+      "@type": "Instrumentation",
+      "label": "Orchester"
+    }
+  ]
 }
