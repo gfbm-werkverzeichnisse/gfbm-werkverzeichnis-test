@@ -1,4 +1,48 @@
 {
   "@context": "../schema/context.jsonld",
-  "entries": []
+  "entries": [
+    {
+      "@id": "expressions:1",
+      "@type": "Expression",
+      "label": "Das traurige Lied",
+      "languages": [
+        "terms:French"
+      ],
+      "instrumentation": "instrumentations:Orchester",
+      "key": {
+        "description": "D-Dur"
+      },
+      "meter": {
+        "meterCount": 2,
+        "meterUnit": 4,
+        "meterSymbol": "common"
+      },
+      "tempo": "180 BPM",
+      "dateCreated": {
+        "year": "1876",
+        "certainty": "terms:HighCertainty"
+      }
+    },
+    {
+      "@id": "expressions:1-2",
+      "@type": "Expression",
+      "label": "Das traurige Lied (Fassung 2)",
+      "languages": [
+        "terms:Italian"
+      ],
+      "instrumentation": "instrumentations:Orchester",
+      "key": {
+        "description": "D-Moll"
+      },
+      "meter": {
+        "meterCount": 2,
+        "meterUnit": 3
+      },
+      "tempo": "Allegro",
+      "dateCreated": {
+        "description": "1873",
+        "year": "1873"
+      }
+    }
+  ]
 }
