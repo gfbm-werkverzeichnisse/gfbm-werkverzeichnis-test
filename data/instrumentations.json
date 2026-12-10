@@ -9,7 +9,19 @@
     {
       "@id": "instrumentations:Orchester",
       "@type": "Instrumentation",
-      "label": "Orchester"
+      "label": "Orchester",
+      "details": [
+        {
+          "description": "Stimmen",
+          "quantity": 5,
+          "position": 1
+        },
+        {
+          "description": "Posaunen",
+          "quantity": 2,
+          "position": 2
+        }
+      ]
     }
   ]
 }
